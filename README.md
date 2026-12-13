@@ -1,9 +1,24 @@
-# tiny-lm
+# Mini_LLM
 
 Reti neurali implementate da zero in Python, con un language model finale in NumPy.
 Il progetto è nato come esercizio didattico: prima un neurone, poi una rete a strati,
 infine un language model a n-grammi con embedding — prima a mano, poi ottimizzato
 con matrici NumPy.
+
+> **English.** Mini_LLM builds neural networks from scratch in Python: a single neuron, a
+> feed-forward network with hand-written backpropagation, and finally a small n-gram language
+> model with embeddings, first in plain Python and then vectorised with NumPy mini-batches
+> (~172× faster). It is meant to be read: every gradient is written out by hand. Run it with
+> `pip install numpy` and `python live.py`.
+
+## Installazione
+
+```bash
+git clone https://github.com/gabrieleforestieri0912-lab/Mini_LLM.git
+cd Mini_LLM
+pip install numpy
+python live.py
+```
 
 ## Struttura
 
