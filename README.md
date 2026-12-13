@@ -64,3 +64,7 @@ stessa qualità; batch piccoli (8-16) danno una val ppl leggermente migliore.
 
 Similarità semantica appresa dagli embedding: `gatto–cane` 0,67,
 con `cane` vicino a `gatto`, `coniglio`, `cavallo`.
+
+## Licenza
+
+Rilasciato sotto licenza **MIT**. Vedi [LICENSE](LICENSE).
